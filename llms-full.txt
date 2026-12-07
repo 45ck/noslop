@@ -441,6 +441,10 @@ noslop installs a **starter quality config** alongside every pack's gate plumbin
 - [Greenfield projects](docs/guides/greenfield.md) — setup wizard walkthrough, first-commit checklist, recommended configs per stack
 - [Coding agents](docs/guides/coding-agents.md) — machine-readable install guide for Claude Code, Copilot Workspace, Cursor
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=noslop), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 MIT
